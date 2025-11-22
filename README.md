@@ -190,3 +190,4 @@ TimeGPT is closed source. However, this SDK is open source and available under t
 ## 📞 Get in touch
 
 For any questions or feedback, please feel free to reach out to us at ops [at] nixtla.io.
+
